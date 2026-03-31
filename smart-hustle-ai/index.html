@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Smart Hustle AI – Find Your Next Hustle</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page-wrapper">
+    <header class="site-header">
+      <div class="logo">
+        <span class="logo-mark">🧠</span>
+        <span class="logo-text">Smart Hustle <span>AI</span></span>
+      </div>
+      <nav class="site-nav">
+        <a href="#hustleForm">Get started</a>
+        <a href="works.html">How it works</a>
+        <a href="about.html">About</a>
+      </nav>
+    </header>
+
+    <main class="main">
+      <section class="hero">
+        <div class="hero-text">
+          <h1>Turn your <span class="highlight">skills</span> into income.</h1>
+          <p class="hero-subtitle">
+            Smart Hustle AI analyzes your skills, time and budget to suggest 
+            practical, low‑risk hustles you can start today.
+          </p>
+          <ul class="hero-bullets">
+            <li>🎯 Personalized hustle ideas</li>
+            <li>📈 Simple income estimates</li>
+            <li>🚀 Actionable next steps</li>
+          </ul>
+          <a href="#hustleForm" class="hero-cta">Start Now – It’s Free</a>
+        </div>
+        <div class="hero-card">
+          <h2>Quick Hustle Check</h2>
+          <p class="hero-card-subtitle">Tell us a bit about yourself.</p>
+
+          <form id="hustleForm" class="form">
+            <label class="field">
+              <span class="field-label">Your skills</span>
+              <input
+                type="text"
+                id="skills"
+                placeholder="e.g., coding, writing, graphic design"
+                required
+              />
+              <span class="field-hint">Separate multiple skills with commas.</span>
+            </label>
+
+            <label class="field">
+              <span class="field-label">Location (optional)</span>
+              <input
+                type="text"
+                id="location"
+                placeholder="e.g., Lagos, Nairobi, Remote"
+              />
+            </label>
+
+            <div class="field-grid">
+              <label class="field">
+                <span class="field-label">Monthly budget (KSH)</span>
+                <input
+                  type="number"
+                  id="budget"
+                  min="0"
+                  value="0"
+                />
+              </label>
+
+              <label class="field">
+                <span class="field-label">Weekly time (hours)</span>
+                <input
+                  type="number"
+                  id="availability"
+                  min="0"
+                  value="10"
+                />
+              </label>
+            </div>
+
+            <button type="submit" class="btn-primary">
+              Get Hustle Recommendations
+            </button>
+
+            <p class="form-note">No signup required. We don’t store your data in this demo.</p>
+          </form>
+        </div>
+      </section>
+
+      <section class="section results-section">
+        <div class="section-header">
+          <h2>Your Hustle Recommendations</h2>
+          <p>Submit your skills and preferences above and we’ll suggest side hustles that fit you.</p>
+        </div>
+      
+        <div id="results" class="results-card">
+          <p class="placeholder">
+            No recommendations yet. Share your skills to see focused, realistic hustle ideas you can start soon.
+          </p>
+        </div>
+      
+        <div class="results-helper">
+          <h3>How to use these results</h3>
+          <ul>
+            <li>Don’t chase every idea – pick 1–2 hustles that feel most aligned.</li>
+            <li>Look for ideas that match your time, budget, and comfort level.</li>
+            <li>Use the suggestions as a starting point and adapt them to your situation.</li>
+          </ul>
+        </div>
+      
+        <div class="results-disclaimer">
+          <p>
+            Smart Hustle AI is for learning and inspiration only. It is not financial or legal advice.
+            Always do your own research before investing time or money.
+          </p>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <p>Smart Hustle AI · Academic Prototype</p>
+      <p class="footer-note">Designed for demonstration and learning purposes only.</p>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+
+</body>
+</html>

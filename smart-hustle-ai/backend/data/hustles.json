@@ -1,0 +1,24 @@
+[
+  {
+    "id": "freelance-writing",
+    "title": "Freelance Writing",
+    "description": "Offer blog posts, newsletters, or website copy to small businesses.",
+    "keywords": ["writing", "content", "copy", "blog"],
+    "location": "remote",
+    "preferredLocations": [],
+    "costLevel": "low",
+    "timePerWeek": "medium",
+    "gettingStarted": "Create 3 samples and pitch 10 businesses via email or LinkedIn."
+  },
+  {
+    "id": "social-media-management",
+    "title": "Social Media Management",
+    "description": "Manage Instagram, TikTok, or Facebook for local brands and creators.",
+    "keywords": ["social media", "instagram", "tiktok", "content"],
+    "location": "mixed",
+    "preferredLocations": ["city", "urban"],
+    "costLevel": "low",
+    "timePerWeek": "medium",
+    "gettingStarted": "Pick a niche, create a simple offer, and reach out to 5 local businesses."
+  }
+]
